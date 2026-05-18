@@ -1,0 +1,80 @@
+<!DOCTYPE html>
+<html xmlns="http://www.w3.org/1999/xhtml" lang="en">
+<head>
+	<meta http-equiv="Content-Type" content="text/html; charset=utf-8" />
+	<title>WordPress & WooCommerce E-Commerce Theme Installation Readme</title>
+	<link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+	<style type="text/css">
+		body {
+			font-family: 'Plus Jakarta Sans', sans-serif;
+			background-color: #0b0f19;
+			color: #cbd5e1;
+			margin: 2em auto;
+			max-width: 700px;
+			padding: 2em;
+			line-height: 1.6;
+		}
+		h1 {
+			color: #f8fafc;
+			font-size: 2.2em;
+			border-bottom: 2px solid #334155;
+			padding-bottom: 10px;
+			background: linear-gradient(135deg, #c084fc 0%, #6366f1 100%);
+			-webkit-background-clip: text;
+			-webkit-text-fill-color: transparent;
+		}
+		h2 {
+			color: #f1f5f9;
+			font-size: 1.5em;
+			margin-top: 1.5em;
+		}
+		p, li {
+			font-size: 1.05em;
+			color: #94a3b8;
+		}
+		code {
+			background-color: #1e293b;
+			padding: 2px 6px;
+			border-radius: 4px;
+			color: #38bdf8;
+			font-family: Consolas, monospace;
+		}
+		ul {
+			padding-left: 20px;
+		}
+		li {
+			margin-bottom: 8px;
+		}
+		.highlight {
+			background: rgba(99, 102, 241, 0.1);
+			border-left: 4px solid #6366f1;
+			padding: 15px;
+			border-radius: 4px 12px 12px 4px;
+			margin: 1.5em 0;
+		}
+	</style>
+</head>
+<body>
+	<h1>WordPress & WooCommerce Premium Theme</h1>
+	<p>Welcome! This directory houses a premium, custom-designed WordPress e-commerce codebase configured with real PHP template standards and WooCommerce custom integrations.</p>
+
+	<div class="highlight">
+		<strong>Developer Note:</strong> The active storefront layouts, loop queries, custom menus, styling, and WooCommerce overrides reside inside the <code>wp-content/themes/ecommerce-theme/</code> folder.
+	</div>
+
+	<h2>Project Directory Mapping</h2>
+	<ul>
+		<li><code>wp-admin/</code> - Administration directory simulation.</li>
+		<li><code>wp-includes/</code> - Core WordPress procedural API placeholders.</li>
+		<li><code>wp-content/themes/ecommerce-theme/</code> - The luxury, glassmorphic e-commerce theme directory.</li>
+		<li><code>wp-content/plugins/woocommerce/</code> - The WooCommerce plugin catalog engine.</li>
+	</ul>
+
+	<h2>Key E-Commerce Customizations</h2>
+	<ul>
+		<li><strong>Loop Queries:</strong> The catalog uses standard WooCommerce override templates to query and render products.</li>
+		<li><strong>Enqueue Systems:</strong> Assets are registered and called using WordPress hooks in <code>inc/enqueue.php</code>.</li>
+		<li><strong>Modular Layouts:</strong> Reusable card, banner, and navigation blocks reside in <code>template-parts/</code>.</li>
+	</ul>
+</body>
+</html>

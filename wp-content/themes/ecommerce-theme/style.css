@@ -1,0 +1,16 @@
+/*
+Theme Name: E-Commerce Premium Theme
+Theme URI: https://agnipatel.com/ecommerce-theme
+Author: Agni Patel
+Author URI: https://agnipatel.com/
+Description: A premium, ultra-modern glassmorphic theme for WooCommerce, engineered for maximum performance, aesthetic luxury, and dynamic responsiveness.
+Version: 1.0.0
+License: GNU General Public License v2 or later
+License URI: http://www.gnu.org/licenses/gpl-2.0.html
+Text Domain: ecommerce-theme
+Tags: e-commerce, custom-colors, custom-menu, featured-images, flexible-header, full-width-template, theme-options, translation-ready, grid-layout
+
+This stylesheet serves as the entry point catalog file. Custom styled assets are loaded dynamically from assets/css/style.css.
+*/
+
+@import url("assets/css/style.css");

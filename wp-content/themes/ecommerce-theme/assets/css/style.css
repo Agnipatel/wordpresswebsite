@@ -1,0 +1,232 @@
+/* E-Commerce Premium Storefront Design System */
+
+:root {
+  /* Premium Dark Niche Theme Tokens */
+  --bg-primary: #090d16;
+  --bg-secondary: #111827;
+  --accent-color: #6366f1;
+  --accent-hover: #4f46e5;
+  --text-primary: #f8fafc;
+  --text-secondary: #94a3b8;
+  --border-color: rgba(255, 255, 255, 0.08);
+  --glass-bg: rgba(255, 255, 255, 0.02);
+  --glass-blur: blur(16px);
+  --font-family: 'Plus Jakarta Sans', sans-serif;
+  --font-display: 'Playfair Display', serif;
+  --transition: all 0.35s cubic-bezier(0.4, 0, 0.2, 1);
+  --shadow: 0 12px 40px rgba(0, 0, 0, 0.3);
+}
+
+/* Base Normalizations */
+body {
+  background-color: var(--bg-primary);
+  color: var(--text-primary);
+  font-family: var(--font-family);
+  font-size: 16px;
+  line-height: 1.6;
+  margin: 0;
+  padding: 0;
+  overflow-x: hidden;
+}
+
+/* Simulated Admin Bar Padding offset */
+body.logged-in, body {
+  padding-top: 32px;
+}
+
+/* Simulated Admin Bar Styles */
+.wp-admin-bar-sim {
+  position: fixed;
+  top: 0;
+  left: 0;
+  right: 0;
+  height: 32px;
+  background: #1d2327;
+  color: #c3c4c7;
+  font-size: 13px;
+  line-height: 32px;
+  z-index: 99999;
+  display: flex;
+  justify-content: space-between;
+  padding: 0 15px;
+  font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Oxygen-Sans, Ubuntu, Cantarell, "Helvetica Neue", sans-serif;
+}
+.admin-bar-left, .admin-bar-right {
+  display: flex;
+  align-items: center;
+  gap: 15px;
+}
+.admin-bar-item {
+  color: #c3c4c7;
+  text-decoration: none;
+  display: flex;
+  align-items: center;
+  gap: 6px;
+  transition: color 0.15s ease;
+  cursor: pointer;
+}
+.admin-bar-item:hover {
+  color: #72aee6;
+}
+.admin-bar-user {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+}
+.avatar-img {
+  border-radius: 50%;
+  width: 20px;
+  height: 20px;
+}
+
+/* Glassmorphism Accents */
+.glassmorphism {
+  background: var(--glass-bg);
+  backdrop-filter: var(--glass-blur);
+  border: 1px solid var(--border-color);
+  border-radius: 20px;
+  transition: var(--transition);
+}
+.glassmorphism:hover {
+  border-color: rgba(99, 102, 241, 0.25);
+  box-shadow: var(--shadow);
+}
+
+/* Typography Enhancements */
+.text-gradient-primary {
+  background: linear-gradient(135deg, #c084fc 0%, #6366f1 100%);
+  -webkit-background-clip: text;
+  -webkit-text-fill-color: transparent;
+}
+h1, h2, h3, h4, h5, h6 {
+  color: var(--text-primary);
+  font-family: var(--font-family);
+}
+h2 {
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+
+/* Premium Navbar Layout styling */
+.custom-navbar {
+  background: rgba(9, 13, 22, 0.7);
+  backdrop-filter: var(--glass-blur);
+  border-bottom: 1px solid var(--border-color);
+  padding: 1.25rem 0;
+  position: sticky;
+  top: 32px;
+  z-index: 1000;
+}
+.navbar-brand-custom {
+  font-size: 1.4rem;
+  font-weight: 800;
+  letter-spacing: -0.01em;
+  text-decoration: none;
+}
+.nav-link-custom {
+  color: var(--text-secondary);
+  text-decoration: none;
+  font-weight: 500;
+  font-size: 0.95rem;
+  padding: 0.5rem 1rem;
+  transition: var(--transition);
+}
+.nav-link-custom:hover {
+  color: var(--text-primary);
+}
+
+/* Modern Hero Section styling */
+.hero-wrapper {
+  background: radial-gradient(circle at 80% 20%, rgba(99, 102, 241, 0.12) 0%, transparent 50%),
+              radial-gradient(circle at 10% 80%, rgba(236, 72, 153, 0.08) 0%, transparent 50%);
+  border-radius: 30px;
+  border: 1px solid var(--border-color);
+  margin-top: 1.5rem;
+}
+.hero-title {
+  font-family: var(--font-display);
+  font-size: 3.5rem;
+  font-weight: 700;
+  line-height: 1.2;
+}
+
+/* Product Cards Grid styling */
+.product-card {
+  position: relative;
+  overflow: hidden;
+  transition: var(--transition);
+  border-radius: 20px;
+}
+.product-thumbnail-container {
+  overflow: hidden;
+  border-radius: 16px;
+  position: relative;
+}
+.product-card-img {
+  transition: var(--transition);
+}
+.product-card:hover .product-card-img {
+  transform: scale(1.08);
+}
+.card-badge {
+  position: absolute;
+  top: 15px;
+  left: 15px;
+  background: linear-gradient(135deg, #a78bfa 0%, #ec4899 100%);
+  color: white;
+  padding: 0.35rem 0.85rem;
+  border-radius: 50px;
+  font-size: 0.75rem;
+  font-weight: 700;
+  text-transform: uppercase;
+}
+.btn-add-to-cart {
+  background: var(--accent-color);
+  border: none;
+  color: white;
+  border-radius: 12px;
+  padding: 0.75rem 1.25rem;
+  font-weight: 600;
+  transition: var(--transition);
+}
+.btn-add-to-cart:hover {
+  background: var(--accent-hover);
+  box-shadow: 0 6px 20px rgba(99, 102, 241, 0.3);
+}
+
+/* Input Fields overrides */
+.glass-input {
+  background: rgba(255, 255, 255, 0.03);
+  border: 1px solid var(--border-color);
+  color: var(--text-primary);
+  border-radius: 12px;
+  padding: 0.75rem 1.25rem;
+  transition: var(--transition);
+}
+.glass-input:focus {
+  background: rgba(255, 255, 255, 0.05);
+  border-color: var(--accent-color);
+  color: var(--text-primary);
+  box-shadow: 0 0 0 3px rgba(99, 102, 241, 0.15);
+}
+
+/* Glow Effects */
+.glow-sphere {
+  position: absolute;
+  width: 300px;
+  height: 300px;
+  border-radius: 50%;
+  filter: blur(100px);
+  z-index: -1;
+  opacity: 0.35;
+}
+.left-glow {
+  background: #6366f1;
+  top: -150px;
+  left: -150px;
+}
+.right-glow {
+  background: #ec4899;
+  bottom: -150px;
+  right: -150px;
+}
